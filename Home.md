@@ -14,4 +14,4 @@ So, after project is downloaded user has to built only client part of applicatio
 
 Second client who want to play on other machine should do the same.
 
-If server under specified address is running the game start after second client connects. 
+If server under specified address is running the game starts after second client connects. 
