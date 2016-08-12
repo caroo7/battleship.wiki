@@ -3,9 +3,7 @@ You can download or clone project repository using link: https://github.com/caro
 
 Under linux console go to the project main directory and execute "mvn package" ("mvn install" or any different maven command which creates necessary packages). 
 
-After necessary jars generation go to "Client" and "Server" directory. In both there is "target" dir in which you can find client-executable.jar and server-executable.jar. Copy them to the main directory of project.
-
-In main project dir you can find "script.sh" file. After you copy jars to this dir just run this script and game will start.
+In main project dir you can find "script.sh" file. Start it and play!
 
 # How to run (server and two clients).
 There is also possibility to play on two machines. In this case user has to change config.properties file which is located under 'Client/src/main/resources/' dir. This file contains one property which determine the IP address of machine in LAN (local area network) on which server is running.
